@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root,
+  .dark {
+    /* Zinc Dark Mode Palette as Default */
+    --background: 240 10% 3.9%;      /* #09090b / zinc-950 */
+    --foreground: 0 0% 98%;           /* #fafafa / zinc-100 */
+
+    --card: 240 5.9% 10%;             /* #18181b / zinc-900 */
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 10% 3.9%;          /* #09090b / zinc-950 */
+    --popover-foreground: 0 0% 98%;
+
+    /* Contrast elements */
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+
+    /* USM Gold secondary */
+    --secondary: 43 95% 48%;          /* #D99B00 */
+    --secondary-foreground: 240 10% 3.9%;
+
+    --muted: 240 3.7% 15.9%;          /* #27272a / zinc-800 */
+    --muted-foreground: 240 5% 64.9%; /* #a1a1aa / zinc-400 */
+
+    --accent: 240 3.7% 15.9%;         /* zinc-800 */
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 3.7% 15.9%;         /* #27272a / zinc-800 */
+    --input: 240 3.7% 15.9%;          /* #27272a / zinc-800 */
+    --ring: 240 4.9% 83.9%;
+
+    --radius: 0.5rem;
+
+    /* USM Corporate Variables */
+    --usm-navy: 205 85% 25%;
+    --usm-navy-dark: 205 90% 12%;
+    --usm-navy-light: 205 60% 40%;
+    --usm-gold: 43 95% 48%;
+    --usm-gold-light: 45 100% 60%;
+    --usm-gold-dark: 40 90% 38%;
+    --usm-blue: 210 90% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-zinc-950 text-zinc-100 antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    color-scheme: dark;
+  }
+}
